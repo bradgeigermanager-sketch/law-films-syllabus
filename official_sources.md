@@ -135,7 +135,7 @@ Deep-link by amendment in the week tables below.
 ## Part 2 — Cases by Chain
 
 ### How to read each entry
-```
+
 
 Case Name (Year)
 Citation: U.S. Reports
@@ -147,7 +147,6 @@ Rule: 1-line rule
 Film: narrative film that shows the case
 Week: syllabus week
 
-````
 
 Court level is labeled. Not every case is SCOTUS.
 
