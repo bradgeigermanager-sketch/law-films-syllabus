@@ -57,8 +57,10 @@ Cases × Films × Books × Documentaries × Educational Films × Streaming
 
 ## Citation Graph — How Cases Connect
 
-See `cases.md` for full graph. Summary:
-```
+See `cases.md` for full graph. 
+
+Summary:
+
 
 CHAIN 1: DEFENSE
 Betts (1942) → Gideon (1963) → Miranda (1966) → Brady (1963) → Strickland (1984) → J.D.B. (2011)
