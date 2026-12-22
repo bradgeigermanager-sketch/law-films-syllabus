@@ -590,7 +590,7 @@ curl -H "Authorization: Token $COURTLISTENER_TOKEN" \
 # Get citation graph — what this case cites
 curl -H "Authorization: Token $COURTLISTENER_TOKEN" \
   "https://www.courtlistener.com/api/rest/v4/opinions-cited/?citing_gt=CLUSTER_ID&direction=cited"
-````
+
 
 ---
 
