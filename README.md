@@ -101,6 +101,7 @@ HUB: Court connects Chain 1 + Brandenburg + Barker
 | `streaming.md` | Streaming / access links, Kanopy / PBS / Criterion / Netflix, rent prices |
 | `cases.json` | Citation graph — nodes = cases, edges = citations, films attached — for visualization |
 | `films.json` | All films — title, year, country, theme, legal_topic, syllabus_week, streaming |
+| `sources.md` | Official copies of laws + cases, with court level labeled |
 
 ---
 
