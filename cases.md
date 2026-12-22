@@ -1,6 +1,6 @@
 ````markdown
 # Cases — Full List, Citation Graph, Links
-
+Full links + official sources: see `sources.md`. This file is the teaching notes + citation graph.
 All cases are free on CourtListener / Oyez / Cornell LII.
 Citation graph via CourtListener API: `https://www.courtlistener.com/api/rest/v4/opinions-cited/`
 Parser: https://github.com/freelawproject/eyecite
