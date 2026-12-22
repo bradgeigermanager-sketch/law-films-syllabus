@@ -82,7 +82,7 @@ HUB: Just Mercy connects Chain 1 + Chain 2 + Chain 4
 HUB: 13th connects Chain 2 + Chain 3 + Shelby
 HUB: Court connects Chain 1 + Brandenburg + Barker
 
-```
+
 
 **Data source:** CourtListener Citation Graph — https://github.com/freelawproject/courtlistener
 **API:** `https://www.courtlistener.com/api/rest/v4/opinions-cited/`
